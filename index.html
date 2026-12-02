@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>答循 GEO · 企业 AI 可见度工作台</title>
+  <meta name="description" content="答循 GEO 帮助品牌与内容团队从客户常问的问题出发，观察 AI 回答、核对引用来源，并在更新内容后用同一组问题复测。">
+  <link rel="canonical" href="https://xuyang1996.github.io/daxun-geo-site/">
+  <style>
+    :root { color-scheme: light; --ink: #172e26; --soft: #426254; --line: #c5d1c8; --accent: #276346; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--ink); background: #fbfcf9; font: 1rem/1.8 "Inter", "PingFang SC", "Microsoft YaHei", sans-serif; }
+    a { color: inherit; text-underline-offset: .3em; }
+    a:focus-visible { outline: 3px solid #dd8f24; outline-offset: 5px; }
+    .wrap { width: min(72rem, 88%); margin-inline: auto; }
+    header { border-bottom: 1px solid var(--line); }
+    header .wrap, footer .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; }
+    header .wrap { min-height: 5rem; }
+    .brand { display: inline-flex; align-items: center; gap: .65rem; font-size: 1.2rem; font-weight: 750; text-decoration: none; }
+    .mark { display: inline-block; width: 1.7rem; height: 1.7rem; border: .34rem double var(--accent); border-radius: 50% 50% 50% 15%; transform: rotate(-12deg); }
+    nav { display: flex; gap: 1.5rem; color: var(--soft); }
+    nav a { text-decoration: none; } nav a:hover { text-decoration: underline; }
+    .hero { padding: clamp(3.5rem, 8vw, 7rem) 0; background: #eaf2e9; }
+    .intro { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, .85fr); gap: clamp(2rem, 6vw, 6rem); align-items: end; }
+    h1, h2, h3, p, blockquote { margin: 0; }
+    h1 { font-size: clamp(2.75rem, 5.3vw, 4.9rem); line-height: 1.2; letter-spacing: -.045em; font-weight: 720; text-wrap: balance; }
+    .lead { margin-top: 1.6rem; max-width: 35em; color: var(--soft); font-size: 1.16rem; }
+    .example { padding: 1.65rem 1.8rem; background: #214c39; color: white; border-radius: 1rem 1rem 1rem .18rem; }
+    .example p { font-size: .9rem; color: #cce8ce; margin-bottom: .75rem; }
+    blockquote { font: 500 clamp(1.35rem, 2.1vw, 1.85rem)/1.55 "STIX Two Text", "Songti SC", "SimSun", serif; }
+    .flow { padding-block: clamp(3rem, 6vw, 5rem); }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); line-height: 1.35; letter-spacing: -.03em; }
+    .steps { margin-top: 2rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.4rem; }
+    article { border-top: 2px solid var(--accent); padding-top: 1.1rem; }
+    h3 { font-size: 1.2rem; } article p { margin-top: .65rem; color: var(--soft); }
+    footer { border-top: 1px solid var(--line); padding-block: 1.1rem; color: var(--soft); font-size: .9rem; }
+    @media (max-width: 48rem) { .intro, .steps { grid-template-columns: 1fr; } .steps { gap: 1.5rem; } nav { gap: .9rem; } .wrap { width: 89%; } }
+  </style>
+</head>
+<body id="top">
+  <header><div class="wrap">
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>答循 GEO</a>
+    <nav aria-label="页面导航"><a href="#about">产品介绍</a><a href="#workflow">使用流程</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="about" aria-labelledby="title"><div class="wrap intro">
+      <div><h1 id="title">答循 GEO<br>企业 AI 可见度工作台</h1>
+      <p class="lead">从客户常问的问题出发，了解 AI 如何描述你的品牌。答循 GEO 帮助企业市场、品牌和内容团队回看回答与引用，选择值得修改的内容，并跟踪发布后的变化。</p></div>
+      <aside class="example" aria-label="使用场景"><p>一个品牌团队可能会问</p>
+      <blockquote>客户向 AI 咨询产品选型时，为什么回答提到了竞品？它参考了哪些页面？</blockquote></aside>
+    </div></section>
+    <section class="wrap flow" id="workflow" aria-labelledby="workflow-title"><h2 id="workflow-title">团队怎么使用答循 GEO</h2>
+      <div class="steps">
+        <article><h3>观察客户问题</h3><p>把客户在选型时会问的问题保存为题组。查看每道题的回答原文、品牌提及、明确推荐和引用来源。</p></article>
+        <article><h3>根据证据改稿</h3><p>从具体回答或引用回到相关内容，核对产品事实，保留稿件版本，由团队确认后登记实际发布的页面。</p></article>
+        <article><h3>发布后同题复测</h3><p>沿用发布前的问题和观察条件，比较可用样本。结合引用片段与新版内容，决定继续观察还是再次修改。</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>答循 GEO</span><a href="#top">返回页首</a></div></footer>
+</body>
+</html>
